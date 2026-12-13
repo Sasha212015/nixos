@@ -27,6 +27,8 @@
     };
   };
 
+  environment.shellAliases.rebuild = "sudo nixos-rebuild switch --flake /home/oleks/nixos#oleksandr";
+
   # Use latest kernel.
   boot.kernelPackages = pkgs.linuxPackages_latest;
 

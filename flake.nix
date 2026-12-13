@@ -16,7 +16,7 @@
     };
   };
 
-  outputs = { self, nixpkgs, home-manager, ... }@inputs: {
+  outputs = { self, nixpkgs, home-manager, caelestia-shell, ... }@inputs: {
     # Please replace my-nixos with your hostname
     nixosConfigurations.oleksandr = nixpkgs.lib.nixosSystem {
       modules = [
@@ -25,7 +25,12 @@
         {
           home-manager.useGlobalPkgs = true;
           home-manager.useUserPackages = true;
-          home-manager.users.oleks = import ./home.nix;
+          home-manager.users.oleks = {
+            imports = [
+              caelestia-shell.homeManagerModules.default
+              ./home.nix
+            ];
+          };
         }
       ];
     };
