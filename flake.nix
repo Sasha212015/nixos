@@ -21,6 +21,7 @@
     nixosConfigurations.oleksandr = nixpkgs.lib.nixosSystem {
       modules = [
         ./configuration.nix
+        ./wm.nix
         home-manager.nixosModules.home-manager
         {
           home-manager.useGlobalPkgs = true;

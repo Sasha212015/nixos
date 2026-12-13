@@ -11,8 +11,4 @@
   programs.caelestia = {
     enable = true;
   };
-
-  programs.hyprland = {
-    enable = true;
-  };
 }
