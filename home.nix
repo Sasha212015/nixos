@@ -7,4 +7,8 @@
   programs.vscodium = {
     enable = true;
   };
+
+  programs.caelestia = {
+    enable = true;
+  };
 }
